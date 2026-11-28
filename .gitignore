@@ -1,0 +1,10 @@
+*backups/
+*production/
+jlcpcb/
+fp-info-cache
+*.xml
+*.log
+*.step
+*.x3d
+~*
+fabrication-toolkit-options.json
