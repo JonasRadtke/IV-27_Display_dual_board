@@ -261,16 +261,16 @@
 		)
 	)
 	(junction
-		(at 60.96 24.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "649ec1cc-dadb-4d55-8997-4cb1704bfc5d")
-	)
-	(junction
 		(at 95.25 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8ff9a506-6e6b-4300-9e59-1da49e7d07fc")
+		(uuid "2a7dd78a-78ef-4181-9a7b-eeb107d3462f")
+	)
+	(junction
+		(at 91.44 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "649ec1cc-dadb-4d55-8997-4cb1704bfc5d")
 	)
 	(wire
 		(pts
@@ -284,7 +284,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 46.99) (xy 111.76 46.99)
+			(xy 95.25 39.37) (xy 111.76 39.37)
 		)
 		(stroke
 			(width 0)
@@ -294,7 +294,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 24.13) (xy 95.25 24.13)
+			(xy 91.44 24.13) (xy 95.25 24.13)
 		)
 		(stroke
 			(width 0)
@@ -304,7 +304,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 20.32) (xy 49.53 24.13)
+			(xy 80.01 20.32) (xy 80.01 24.13)
 		)
 		(stroke
 			(width 0)
@@ -314,7 +314,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 24.13) (xy 60.96 24.13)
+			(xy 80.01 24.13) (xy 91.44 24.13)
 		)
 		(stroke
 			(width 0)
@@ -324,7 +324,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 20.32) (xy 60.96 24.13)
+			(xy 91.44 20.32) (xy 91.44 24.13)
 		)
 		(stroke
 			(width 0)
@@ -334,7 +334,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 24.13) (xy 95.25 46.99)
+			(xy 95.25 24.13) (xy 95.25 39.37)
 		)
 		(stroke
 			(width 0)
@@ -344,7 +344,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 49.53 20.32 0)
+		(at 80.01 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -355,7 +355,7 @@
 		(fields_autoplaced yes)
 		(uuid "96c6e2b8-39dd-45d9-b777-d3601387e812")
 		(property "Reference" "#PWR01"
-			(at 49.53 24.13 0)
+			(at 80.01 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -366,7 +366,7 @@
 			)
 		)
 		(property "Value" "+5VBUS"
-			(at 49.53 15.24 0)
+			(at 80.01 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -376,7 +376,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 49.53 20.32 0)
+			(at 80.01 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -387,7 +387,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 20.32 0)
+			(at 80.01 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -398,7 +398,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 49.53 20.32 0)
+			(at 80.01 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -422,7 +422,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 60.96 20.32 0)
+		(at 91.44 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -433,7 +433,7 @@
 		(fields_autoplaced yes)
 		(uuid "ed98ff7a-499e-487c-84f7-c53ba2332988")
 		(property "Reference" "#FLG03"
-			(at 60.96 18.415 0)
+			(at 91.44 18.415 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -444,7 +444,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 60.96 15.24 0)
+			(at 91.44 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -454,7 +454,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 60.96 20.32 0)
+			(at 91.44 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -465,7 +465,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 20.32 0)
+			(at 91.44 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -476,7 +476,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 60.96 20.32 0)
+			(at 91.44 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -499,7 +499,7 @@
 		)
 	)
 	(sheet
-		(at 111.76 36.83)
+		(at 111.76 35.56)
 		(size 20.32 41.91)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -515,7 +515,7 @@
 		)
 		(uuid "1a1dad1f-5f11-4bb1-b46f-1ca6dd6c48bf")
 		(property "Sheetname" "Controller & Display"
-			(at 111.76 36.1184 0)
+			(at 111.76 34.8484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -526,7 +526,7 @@
 			)
 		)
 		(property "Sheetfile" "controller.kicad_sch"
-			(at 111.76 79.3246 0)
+			(at 111.76 78.0546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -536,28 +536,8 @@
 				(justify left top)
 			)
 		)
-		(pin "USB_DP" output
-			(at 111.76 40.64 180)
-			(uuid "d78d5ac3-a803-4584-8137-fa9365f01d88")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "USB_DM" output
-			(at 111.76 43.18 180)
-			(uuid "48fc6378-ca86-46db-beb7-3636f041afe9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "5V" input
-			(at 111.76 46.99 180)
+			(at 111.76 39.37 180)
 			(uuid "515b6f69-732f-46e6-a171-a55b07308f22")
 			(effects
 				(font
